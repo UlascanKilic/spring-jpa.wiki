@@ -2,7 +2,7 @@ Welcome to the spring-jpa wiki!
 
 ## Table of Context
      
-+ [What is JPA?](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#what-is-jpa)
++ [What is JPA?](https://github.com/UlascanKilic/spring-jpa/wiki/Home/what-is-jpa)
 + [What is Hibernate?](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#what-is-hibernate)
 + [Entity Life Cycle](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#entity-life-cycle)
   - [Persistence Context](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#persistence-context)
