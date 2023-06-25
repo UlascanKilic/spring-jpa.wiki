@@ -3,21 +3,21 @@ Welcome to the spring-jpa wiki!
 ## Table of Context
      
 + [What is JPA?](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#what-is-jpa)
-+ [What is Hibernate?](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#what-is-hibernate)
-+ [Entity Life Cycle](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#entity-life-cycle)
-  - [Persistence Context](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#persistence-context)
-  - [Transient State](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#transient-state)
-  - [Managed State](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#managed-state)
-    * [Persisting](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#persisting)
-    * [Attached to Persistence Context](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#attached-to-persistence-context)
-  - [Detached State](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#detached-state)
-    * [Detaching](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#detaching)
-    * [No Persistence Context Association](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#no-persistence-context-association)
-  - [Merging](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#merging)
-  - [Removed State](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#removed-state)
-    * [Removing](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#removing)
-    * [Deletion](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#deletion)
-  - [Transient State (Again)](https://github.com/UlascanKilic/spring-jpa/wiki/Home/_edit#transient-state-again)
++ [What is Hibernate?](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#what-is-hibernate)
++ [Entity Life Cycle](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#entity-life-cycle)
+  - [Persistence Context](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#persistence-context)
+  - [Transient State](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#transient-state)
+  - [Managed State](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#managed-state)
+    * [Persisting](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#persisting)
+    * [Attached to Persistence Context](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#attached-to-persistence-context)
+  - [Detached State](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#detached-state)
+    * [Detaching](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#detaching)
+    * [No Persistence Context Association](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#no-persistence-context-association)
+  - [Merging](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#merging)
+  - [Removed State](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#removed-state)
+    * [Removing](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#removing)
+    * [Deletion](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#deletion)
+  - [Transient State (Again)](https://github.com/UlascanKilic/spring-jpa/wiki/Home/#transient-state-again)
 + [Recap]()
   - [Normalization in Databases](https://github.com/UlascanKilic/spring-jpa/wiki/What-is-JPA%3F)
     * [1-1 Relation]()
@@ -72,6 +72,8 @@ Welcome to the spring-jpa wiki!
 ## Entity Life Cycle ##
 
 Each Hibernate entity undergoes a transformative journey within the framework, cascading through states of transience, management, detachment, or deletion. Comprehending the intricacies of these states, both in terms of conceptual and technical nuances, is imperative to wield Hibernate with dexterity
+
+![](https://raw.githubusercontent.com/UlascanKilic/spring-jpa/main/images/lifecycle.png)
 
 * #### Persistence Context ####
 The Persistence Context is a crucial concept in JPA and Hibernate. It represents the environment or context in which entity objects are managed and their state is tracked during interactions with the database. The Persistence Context is typically associated with an EntityManager.
